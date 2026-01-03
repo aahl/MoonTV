@@ -1,26 +1,17 @@
 {
   "cache_time": 7200,
   "api_site": {
+    "iqiyizy": {
+      "api": "https://iqiyizyapi.com/api.php/provide/vod",
+      "name": "爱奇艺"
+    },
     "ruyi": {
       "api": "https://cj.rycjapi.com/api.php/provide/vod",
       "name": "如意"
     },
-    "heimuer": {
-      "api": "https://json.heimuer.xyz/api.php/provide/vod",
-      "name": "黑木耳",
-      "detail": "https://heimuer.tv"
-    },
-    "zyku1080": {
-      "api": "https://api.1080zyku.com/inc/api.php/provide/vod",
-      "name": "1080源"
-    },
-    "zyku1080json": {
-      "api": "https://api.1080zyku.com/inc/apijson.php",
-      "name": "1080源json"
-    },
-    "zyku1080mac10": {
-      "api": "https://api.1080zyku.com/inc/api_mac10.php",
-      "name": "1080源mac10"
+    "yzzy": {
+      "api": "https://api.yzzy-api.com/inc/apijson.php",
+      "name": "优质"
     },
     "ffzyapi": {
       "api": "https://cj.ffzyapi.com/api.php/provide/vod",
@@ -28,8 +19,7 @@
     },
     "ffzy": {
       "api": "http://ffzy5.tv/api.php/provide/vod",
-      "name": "非凡影视",
-      "detail": "http://ffzy5.tv"
+      "name": "非凡影视"
     },
     "ikun": {
       "api": "https://ikunzyapi.com/api.php/provide/vod",
@@ -40,7 +30,7 @@
       "name": "爱坤m3u8"
     },
     "aliys": {
-      "api": "http://aliys.cn:90/api.php/provide/vod/",
+      "api": "http://aliys.cn:90/api.php/provide/vod",
       "name": "阿里源"
     },
     "lzi": {
@@ -59,9 +49,9 @@
       "api": "https://360zy.com/api.php/provide/vod",
       "name": "360"
     },
-    "sea360": {
-      "api": "https://360zy.com/api.php/seaxml/vod",
-      "name": "360 Sea"
+    "360zyzz": {
+      "api": "https://360zyzz.com/api.php/provide/vod",
+      "name": "360ZZ"
     },
     "feidaozy": {
       "api": "http://www.feidaozy.com/api.php/provide/vod",
@@ -70,6 +60,10 @@
     "mdzy": {
       "api": "https://www.mdzyapi.com/api.php/provide/vod",
       "name": "魔都"
+    },
+    "moduapi": {
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod",
+      "name": "魔都采集"
     },
     "hw8live": {
       "api": "https://hw8.live/api.php/provide/vod",
@@ -123,14 +117,17 @@
       "api": "https://api.ukuapi.com/api.php/provide/vod",
       "name": "U酷"
     },
+    "ukuapi88": {
+      "api": "https://api.ukuapi88.com/api.php/provide/vod",
+      "name": "U酷88"
+    },
     "hhzyapi": {
       "api": "https://hhzyapi.com/api.php/provide/vod",
       "name": "豪华"
     },
     "jisu": {
       "api": "https://jszyapi.com/api.php/provide/vod",
-      "name": "极速",
-      "detail": "https://jszyapi.com"
+      "name": "极速"
     },
     "suoniapi": {
       "api": "https://suoniapi.com/api.php/provide/vod",
@@ -237,8 +234,8 @@
       "name": "八戒"
     },
     "apibdzy": {
-      "api": "https://api.apibdzy.com/api.php/provide/vod/",
-      "name": "百度"
+      "api": "https://api.apibdzy.com/api.php/provide/vod",
+      "name": "百度云"
     },
     "smdyw": {
       "api": "https://img.smdyw.top/api.php/provide/vod",
@@ -301,9 +298,17 @@
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
       "name": "茅台"
     },
+    "maoyanapi": {
+      "api": "https://api.maoyanapi.top/api.php/provide/vod",
+      "name": "猫眼"
+    },
     "dbzy": {
       "api": "https://dbzy.tv/api.php/provide/vod",
       "name": "豆瓣"
+    },
+    "dbzy5": {
+      "api": "https://caiji.dbzy5.com/api.php/provide/vod",
+      "name": "豆瓣5"
     },
     "mozhua": {
       "api": "https://mozhuazy.com/api.php/provide/vod",
@@ -312,6 +317,22 @@
     "wwzy": {
       "api": "https://wwzy.tv/api.php/provide/vod",
       "name": "旺旺"
+    },
+    "sh0o": {
+      "api": "https://zy.sh0o.cn/api.php/provide/vod",
+      "name": "山海"
+    },
+    "lovedan": {
+      "api": "https://lovedan.net/api.php/provide/vod",
+      "name": "艾旦"
+    },
+    "jinchan": {
+      "api": "https://zy.jinchancaiji.com/api.php/provide/vod",
+      "name": "金蝉"
+    },
+    "p2100": {
+      "api": "https://p2100.net/api.php/provide/vod",
+      "name": "飘零"
     }
   }
 }
